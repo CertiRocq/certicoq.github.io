@@ -33,7 +33,11 @@ You can also find end-to-end examples in [tests/programs/tests.v](https://github
 
 ## Publications 
 
+- *[Verification of a Generational Garbage Collector](https://arxiv.org/abs/2609.13186)*, by Shengyi Wang, Kathrin Stark, Andrew W. Appel, arXiv:2609.13186, December 2026.
+  
 - *[Machine-Generated, Machine-Checked Proofs for a Verified Compiler (Experience Report)](https://dl.acm.org/doi/10.1145/3828700)*, by Zoe Paraskevopoulou. Proc. ACM Program. Lang. Vol. 10, No. ICFP, Article 302 (20 pages), August 2026.
+
+- *[AI-Assisted Completion of CertiGC Proofs: An Experience Report](https://arxiv.org/abs/2606.21167)*, by Shengyi Wang, 	arXiv:2606.21167, June 2026.
 
 - *[A Verified Foreign Function Interface between Coq and C](https://doi.org/10.1145/3704860)*, by Joomy Korkut, Kathrin Stark, and Andrew W. Appel. Proc. ACM Program. Lang. 9, POPL, Article 24 (31 pages), January 2025.
 
